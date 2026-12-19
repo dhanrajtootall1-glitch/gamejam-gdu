@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cvp4522qgrk07"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bvh3j"]
+size = Vector2(6, 6)
+
+[node name="player" type="CharacterBody2D" unique_id=2063153189]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=750664738]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=811140667]
+offset_left = -3.0
+offset_top = -3.0
+offset_right = 3.0
+offset_bottom = 3.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1256638595]
+shape = SubResource("RectangleShape2D_bvh3j")
